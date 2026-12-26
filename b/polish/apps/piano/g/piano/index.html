@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ストリートピアノ</title>
+<link rel="stylesheet" href="pop.css">
+<main>
+<section id="menu">
+  <header><b>✦ STREET PIANO</b><button id="exit">町に戻る</button></header>
+  <article>
+    <div class="record"><i></i></div>
+    <small>CHUNK TOWN　/　01</small>
+    <strong>かまって<br>チャンク<span>!</span></strong>
+    <div class="keys"></div>
+  </article>
+  <div class="row"><b>かまってチャンク</b><small id="length">SHORT</small></div>
+  <div class="row"><h2>難易度</h2><span id="best"></span></div>
+  <nav id="levels"></nav>
+  <div id="hint"></div>
+  <details><summary>遊び方と設定</summary>
+    <p>光のラインで下の鍵盤をタップ。長い帯は最後まで押し、矢印は上に払おう。横向きの矢印は押したまま隣へ。つながった２音は同時押し。</p>
+    <label>音量<input id="volume" type="range" min="0" max="100" value="70"></label>
+    <label>流れる速さ<select id="speed"><option value="2100">ゆっくり</option><option value="1550" selected>標準</option><option value="1070">速い</option></select></label>
+    <label>判定をずらす <output id="ms"></output><input id="delay" type="range" min="-200" max="400" step="10" value="0"></label>
+    <p>音が遅れて聞こえる場合は＋方向へ。</p>
+    <label>演出を控えめに<input id="calm" type="checkbox"></label>
+  </details>
+  <button id="play" class="primary">▶　プレイ</button>
+</section>
+<section id="stage" hidden>
+  <header><div><small id="mode"></small><div id="score"></div></div><b id="streak"></b><button id="pause" aria-label="一時停止">Ⅱ</button></header>
+  <div class="bar"><i></i></div>
+  <div id="field">
+    <div id="lanes"></div>
+    <div id="combo"></div><div id="verdict"></div>
+    <div id="pads"></div>
+  </div>
+</section>
+<section id="dialog" hidden></section>
+</main>
+<script type="module" src="live.js"></script>
+</html>
