@@ -1,0 +1,13 @@
+window.__csExcZ=Object.assign(window.__csExcZ||{},{you:["Can you help me with this bag?","あなたはこのかばんのことでわたしを手伝ってくれる？",13,"v~84|手伝う\nl~gd|~49",{s:"p:you",M:"can",v:0,o:"p:i",p:1,q:{req:1}},"hs/pf/q"],
+year:["We lived in that house for three years.","わたしたちは3年間あの家に住んでいた。",99,"l~9d|~94\nw~nf|3年間|tpast,perf,perfprog,pres,fut",{s:"p:we",v:"x_live",p:0,t:1,T:"past"},"yt/knf/nq"],
+yes:["Yes, we have enough chairs for everyone.","はい、わたしたちにはみんなの分の十分ないすがある。",58,"v~84|ある|c|kが|r|s\nt~dq|~ab|p",{l:"d_yes",s:"p:we",v:0,o:1},"yt/pf/n"],
+young:["These trees are still very young.","これらの木はまだとても若い。",84,"tthese trees|~05|p\nm~g5|まだ",{s:0,a_:"young",degree:"very",a:1},"/pf/q"],
+yellow:["A yellow bird sat on the wall.","黄色い鳥はかべの上にとまった。",244,"ta yellow bird|~04\nvsit|とまる|fintr|c\nl~ib|~55",{s:0,v:1,p:2,T:"past"},"/knf/nq"],
+yet:["The train hasn't arrived yet.","電車はまだ着いていない。",70,"tthe train|電車\nv~h6|着く|fintr\nwyet||tperf,pres",{s:0,v:1,t:2,T:"perf",N:true},"/n/q"],
+yesterday:["It rained all day here yesterday.","昨日ここで一日じゅう雨が降った。",110,"w~am|~0a|tpast,pastprog",{s:"p:it",v:"c2_rain",t:0,T:"past"},"iyhs//nq"],
+yourself:["You can make this card yourself.","あなたはこのカードを自分で作れる。",206,"t~d9|~45\nm~n8|自分で",{s:"p:you",M:"can",v:"make",o:0,m:1},"/pf/nq"],
+yard:["The children are playing in the yard.","子どもたちは庭で遊んでいる。",231,"pthe children|~05|p\nl~pb|庭で",{s:0,v:"play",p:1,T:"prog"},"ywt/pknf/nq"],
+youth:["She spent her youth in a small town.","かのじょは小さな町で若いころを過ごした。",137,"vspend|過ごす|c\nt~e5|~a4\nl~kf|~55",{P:"self",s:"p:she",v:0,o:1,p:2,T:"past"},"iyh/kngf/nq"],
+yen:["She saved a thousand yen from her allowance.","かのじょはおこづかいから千円を貯めた。",46,"v~44|貯める\nt~ae|千円\nlfrom {poss} allowance|~57",{s:"p:she",v:0,o:1,p:2,T:"past"},"iyh/kngf/nq"],
+yawn:["I sometimes yawn during long train rides.","わたしはときどき長い電車の旅の間あくびをする。",67,"v~c4|~g6|fintr\nw~hn|~88",{F:"sometimes",s:"p:i",v:0,t:1},"yhs/pf/q"],
+yield:["These apple trees yield plenty of fruit each autumn.","このりんごの木は毎年秋にたくさんの実を実らせる。",278,"tthese apple trees|~07|p\nv~i5|~j4\nt~of|~c6\nw~Eb|~84",{s:0,v:1,o:2,t:3},"/pf/nq"]});
